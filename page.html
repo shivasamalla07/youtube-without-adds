@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
+    <title>Smart YouTube Player</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Smart YouTube Player</h1>
+            <p>Paste a YouTube link and watch your video.</p>
+        </header>
+
+        <form id="videoForm">
+            <input
+                type="text"
+                id="youtubeURL"
+                placeholder="Paste YouTube video or playlist URL..."
+                required
+            >
+
+            <button type="submit">Play Video</button>
+        </form>
+
+        <div id="message" role="status" aria-live="polite"></div>
+
+        <div class="player-container">
+            <div id="player"></div>
+            <div id="placeholder">
+                <span>▶</span>
+                <p>Your video will play here</p>
+            </div>
+        </div>
+
+        <div id="fallback" hidden>
+            <h3>Unable to play this video here.</h3>
+            <p>You can try watching it directly on YouTube.</p>
+
+            <a id="watchOnYoutube"
+               href="#"
+               target="_blank"
+               rel="noopener noreferrer">
+                Watch on YouTube
+            </a>
+        </div>
+
+        <footer>
+            <p>Powered by YouTube IFrame Player API</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
